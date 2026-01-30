@@ -1,0 +1,4 @@
+rumps
+Pillow
+py2app
+ollama
